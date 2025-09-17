@@ -1,0 +1,556 @@
+@import url("https://fonts.googleapis.com/css2?family=Story+Script&display=swap");
+:root {
+  --pri: #000000;
+  --sec: #ffffff;
+  --tri1: #eae4d5;
+  --tri2: #b6b09f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  background: url(./Dashify\ -\ Dynamic.png) no-repeat center;
+}
+
+.allElems {
+  height: 100%;
+  width: 100%;
+  padding: 30px;
+  padding-top: 80px;
+  overflow: hidden;
+  position: absolute;
+}
+.allElems header {
+  width: 100%;
+  height: 40%;
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+.allElems header .header1 {
+  width: 68%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.453);
+  color: var(--sec);
+  padding: 30px 60px;
+  position: relative;
+}
+.allElems header .header1 h1 {
+  font-size: 50px;
+}
+.allElems header .header1 h1 span {
+  font-size: 30px;
+}
+.allElems header .header1 h4 {
+  bottom: 8%;
+  right: 6%;
+  position: absolute;
+  font-size: 20px;
+}
+.allElems header .header1 h4 .ri-map-pin-line {
+  font-weight: 200;
+  font-size: 27px;
+}
+.allElems header .header2 {
+  width: 30%;
+  height: 100%;
+  border-radius: 20px;
+  position: relative;
+}
+.allElems header .header2 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+}
+.allElems header .header2 h2 {
+  z-index: 99;
+  position: absolute;
+  top: 8%;
+  left: 10%;
+  font-size: 50px;
+  font-weight: 600;
+}
+.allElems header .header2 h3 {
+  top: 16%;
+  left: 49%;
+  position: absolute;
+  color: rgb(255, 255, 255);
+}
+.allElems header .header2 h4 {
+  top: 24%;
+  left: 49%;
+  position: absolute;
+  font-size: 15px;
+  font-weight: 400;
+  color: rgb(53, 53, 53);
+}
+.allElems header .header2 h5 {
+  font-size: 15px;
+  font-weight: 400;
+  color: rgb(228, 228, 228);
+}
+.allElems header .header2 .first {
+  position: absolute;
+  top: 60%;
+  left: 10%;
+}
+.allElems header .header2 .second {
+  position: absolute;
+  top: 67%;
+  left: 10%;
+}
+.allElems header .header2 .third {
+  position: absolute;
+  top: 74%;
+  left: 10%;
+}
+.allElems .allFeature {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.allElems .elem {
+  height: 200px;
+  width: 310px;
+  border-radius: 30px;
+  overflow: hidden;
+  background-color: rgb(255, 255, 255);
+  color: var(--black);
+  position: relative;
+  transition: all ease 0.2s;
+  cursor: pointer;
+}
+.allElems .elem img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.allElems .elem h2 {
+  font-size: 30px;
+  position: absolute;
+  top: 15%;
+  left: 10%;
+}
+.allElems .elem .arrow {
+  position: absolute;
+  height: 70px;
+  width: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30% 1%;
+  background-color: #000000;
+  bottom: 0;
+  right: 0;
+}
+.allElems .elem .arrow .right-arrow {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 400;
+  transition: all ease 0.2s;
+}
+.allElems .elem .arrow .right-arrow:hover {
+  scale: 1.5;
+}
+
+.elem:active {
+  scale: 0.95;
+}
+
+.fullElem {
+  height: 100%;
+  width: 100%;
+  padding: 40px;
+  display: none;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background-color: #000000;
+  color: #ffffff;
+}
+.fullElem .back {
+  position: absolute;
+  right: 5%;
+  font-size: 28px;
+  cursor: pointer;
+}
+.fullElem .back:active {
+  scale: 0.95;
+}
+
+.todo-list {
+  height: 100%;
+  width: 100%;
+  background-color: var(--pri);
+  color: var(--sec);
+}
+.todo-list h1 {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3.8em;
+}
+.todo-list .todo-container {
+  width: 100%;
+  height: 80%;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.todo-list .todo-container .addTask {
+  position: relative;
+  height: 100%;
+  width: 33%;
+  border-radius: 20px;
+  background-color: var(--sec);
+  color: var(--pri);
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+.todo-list .todo-container .addTask form {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+}
+.todo-list .todo-container .addTask form input {
+  padding: 15px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  outline: none;
+  border: none;
+  margin-bottom: 20px;
+}
+.todo-list .todo-container .addTask form textarea {
+  padding: 15px 20px;
+  width: 100%;
+  border-radius: 5px;
+  background-color: var(--pri);
+  color: var(--sec);
+  outline: none;
+  font-size: 18px;
+  border: none;
+  margin-bottom: 20px;
+}
+.todo-list .todo-container .addTask form button {
+  padding: 15px 20px;
+  width: 100%;
+  border-radius: 5px;
+  background-color: black;
+  outline: none;
+  border: none;
+  font-size: 18px;
+  color: white;
+  margin-top: 40px;
+  transition: all ease 0.3s;
+}
+.todo-list .todo-container .allTask {
+  height: 100%;
+  width: 65%;
+  border-radius: 30px;
+  background-color: var(--sec);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  overflow: auto;
+}
+.todo-list .todo-container .allTask .task {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 30px;
+  background-color: var(--pri);
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+.todo-list .todo-container .allTask .task h5 {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.todo-list .todo-container .allTask .task h5 span {
+  background-color: red;
+  color: var(--pri);
+  padding: 4px 8px;
+  border-radius: 50px;
+  font-size: 11px;
+}
+.todo-list .todo-container .allTask .task h5 span.true {
+  opacity: 1;
+}
+.todo-list .todo-container .allTask .task h5 span.false {
+  opacity: 0;
+}
+.todo-list .todo-container .allTask .task button {
+  padding: 10px 20px;
+  background-color: green;
+  color: var(--pri);
+  border: none;
+}
+
+button:active {
+  scale: 0.93;
+}
+
+.daily-planner-fullpage {
+  height: 100%;
+  width: 100%;
+}
+.daily-planner-fullpage h1 {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+}
+.daily-planner-fullpage .daily-planner {
+  width: 100%;
+  height: 85%;
+  background-color: #ffffff;
+  padding: 40px;
+  margin-top: 30px;
+  display: flex;
+  align-items: flex-start;
+  border-radius: 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  overflow: auto;
+}
+.daily-planner-fullpage .daily-planner-timer {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 49%;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+.daily-planner-fullpage p {
+  font-size: 18px;
+  position: absolute;
+  top: 14%;
+  left: 3%;
+}
+.daily-planner-fullpage input {
+  font-size: 26px;
+  width: 100%;
+  padding: 20px 40px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  padding-top: 40px;
+  background-color: #000000;
+  color: white;
+}
+
+.Motivational-fullpage {
+  padding: 0;
+}
+.Motivational-fullpage .back {
+  padding-top: 30px;
+  position: fixed;
+  z-index: 1;
+}
+
+.motivation-container {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+  background-color: var(--pri);
+  color: var(--sec);
+}
+.motivation-container .wrapper {
+  max-width: 600px;
+  position: relative;
+  border-radius: 10px;
+  background-color: var(--pri);
+  color: var(--sec);
+  padding: 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  box-shadow: 7px 7px 10px gray;
+}
+.motivation-container .wrapper .quote-divider {
+  width: 70px;
+  height: 2px;
+  margin: 0 auto 1rem;
+  border-radius: 2px;
+  background-color: var(--tri2);
+}
+.motivation-container .wrapper p {
+  font-size: 20px;
+  margin-bottom: 1.2rem;
+  color: var(--sec);
+}
+.motivation-container .wrapper .quote-author {
+  font-size: 1rem;
+  color: #8e8a7f;
+  font-weight: 500;
+}
+.motivation-container .shape1 {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.5;
+  right: 25%;
+  top: 25%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: var(--tri2);
+  animation: movement 6s ease-in-out infinite;
+}
+.motivation-container .shape2 {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  background-color: var(--tri2);
+  border-radius: 50%;
+  z-index: 0;
+  bottom: 29%;
+  left: 27%;
+  animation: movement 6s ease-in-out infinite;
+}
+@keyframes movement {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.Pomodoro-page {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: url(./download.jfif);
+  background-color: #000000;
+}
+.Pomodoro-page h1 {
+  font-size: 50px;
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.Pomodoro-page .pomo-timer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.Pomodoro-page .pomo-timer h2 {
+  font-size: 130px;
+}
+.Pomodoro-page .pomo-timer button {
+  padding: 13px 40px;
+  font-size: 15px;
+  border-radius: 5px;
+  margin-top: 50px;
+  border: none;
+  box-shadow: 5px 5px 10px gray;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.Pomodoro-page .pomo-timer .choose {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+.Pomodoro-page .pomo-timer .choose h3 {
+  font-size: 20px;
+}
+.Pomodoro-page .pomo-timer .choose .h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 1;
+  cursor: pointer;
+}
+.Pomodoro-page .pomo-timer .choose .h1 .line1 {
+  width: 70px;
+  height: 1px;
+  background-color: white;
+  transform-origin: center;
+  scale: 1;
+}
+.Pomodoro-page .pomo-timer .choose .h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.5;
+  cursor: pointer;
+}
+.Pomodoro-page .pomo-timer .choose .h2 .line2 {
+  width: 70px;
+  height: 1px;
+  background-color: white;
+  transform-origin: center;
+  scale: 0;
+}
+.Pomodoro-page .pomo-timer .choose .h3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.5;
+  cursor: pointer;
+}
+.Pomodoro-page .pomo-timer .choose .h3 .line3 {
+  width: 70px;
+  height: 1px;
+  background-color: white;
+  transform-origin: center;
+  scale: 0;
+}
+.Pomodoro-page .pomo-timer .choose .h1:hover {
+  opacity: 1;
+  font-size: 22px;
+}
+.Pomodoro-page .pomo-timer .choose .h2:hover {
+  opacity: 1;
+  font-size: 22px;
+}
+.Pomodoro-page .pomo-timer .choose .h3:hover {
+  opacity: 1;
+  font-size: 22px;
+}/*# sourceMappingURL=style.css.map */

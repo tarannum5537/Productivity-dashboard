@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <section class="allElems">
+
+        <header>
+          <div class="header1">
+            <h3>4 May, 2025</h3>
+            <h1></h1>
+            <h4><i class="ri-map-pin-line"></i> Nasik (MH)</h4>
+
+          </div>
+
+          <div class="header2">
+            <img src="./ChatGPT Image Sep 9, 2025, 10_35_58 AM.png" alt="">
+            <h2></h2>
+            <h3></h3>
+            <h4>Today, Nashik</h4>
+            <h5 class="first" ></h5>
+            <h5 class="second"></h5>
+            <h5 class="third">Wind: 7 km/h</h5>
+          </div>
+        </header>
+
+        <div class="allFeature">
+          
+        <div class="todo elem" >
+          <!-- <img
+
+            src="https://plus.unsplash.com/premium_photo-1710962184909-f9f8dc2c9f5f?q=80&w=3987&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+          /> -->
+
+          <div class="arrow "><i class="ri-arrow-right-up-line  right-arrow " id="0"></i></div>
+          <h2>To Do List</h2>
+        </div>
+        <div class="daily elem">
+          <!-- <img
+            src="https://images.unsplash.com/photo-1677249490921-3246e81f19e3?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+          /> -->
+
+           <div class="arrow"><i class="ri-arrow-right-up-line  right-arrow"  id="1"></i></div>
+          <h2>Daily Planner</h2>
+        </div>
+        <div class="moti elem">
+          <!-- <img
+            src="https://images.unsplash.com/photo-1678986718987-76f0b9357e0f?q=80&w=2000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+          /> -->
+
+           <div class="arrow"><i class="ri-arrow-right-up-line  right-arrow"  id="2"></i></div>
+          <h2>Motivation</h2>
+        </div>
+        <div class="pomo elem" >
+          <!-- <img
+            src="https://images.unsplash.com/photo-1648457259767-e3a7fea65a99?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+          /> -->
+
+           <div class="arrow"><i class="ri-arrow-right-up-line  right-arrow" id="3"></i></div>
+          <h2>Pomodoro Timer</h2>
+        </div>
+        </div>
+
+
+        
+
+      <section class="fullElem todo-list">
+        <div class="back" id="0">
+          <i class="ri-close-large-fill"></i>
+        </div>
+        <h1>Your Personalized Task List</h1>
+        <div class="todo-container">
+          <div class="addTask">
+            <form>
+              <input class="taskinput" type="text" placeholder="Enter Task" />
+              <textarea placeholder="Enter Details" id=""></textarea>
+              <div class="mark-imp">
+                <input type="checkbox" name="" id="check" />
+                <label for="check">Mark as Important!</label>
+              </div>
+              <button>Add Task</button>
+            </form>
+          </div>
+          <div class="allTask"></div>
+        </div>
+      </section>
+      <section class="fullElem daily-planner-fullpage">
+        <div class="back" id="1"><i class="ri-close-large-fill"></i></div>
+        <h1>Plan your day</h1>
+
+        <div class="daily-planner"></div>
+      </section>
+
+      <section class="fullElem Motivational-fullpage">
+        <div class="back" id="2"><i class="ri-close-large-fill"></i></div>
+
+        <div class="motivation-container">
+             <div class="shape1"></div>
+          <div class="shape2"></div>
+  
+            <div class="wrapper">
+           
+          </div>
+        </div>
+    
+      </section>
+
+
+      <section class="fullElem Pomodoro-page">
+        <div class="back" id="3"><i class="ri-close-large-fill"></i></div>
+
+        <h1>Study with me  !</h1>
+        <div class="pomo-timer">
+
+
+          <div class="choose">
+           <div class="h1 upper">
+             <h3>Pomodoro </h3>
+             <div class="line1" ></div>
+           </div>
+           <div class="h2 upper">
+             <h3 id="1">Short Break </h3>
+             <div class="line2" ></div>
+           </div>
+
+            <div class="h3 upper">
+              <h3 id="2">Long Break</h3>
+              <div class="line3" ></div>
+            </div>
+
+          </div>
+          <h2 class="timer">25:00</h2>
+          <button class="start">Start</button>
+          <button class="reset">Reset</button>
+        </div>
+      </section>
+
+
+
+      <section class="fullElem">
+        <div class="back" id="4"><i class="ri-close-large-fill back"></i></div>
+        <h1>Daily Goals</h1>
+      </section>
+    </div>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
